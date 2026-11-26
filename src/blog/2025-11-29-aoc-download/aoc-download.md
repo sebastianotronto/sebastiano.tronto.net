@@ -111,3 +111,8 @@ curl "$url" | sed -n '/<pre><code>/,/<\/code><\/pre>/ p' | (\
         done
 )
 ```
+
+### Update 2026-11-26
+
+I made some changes to the script, the new version now has to be
+called from an existing tmux session.
